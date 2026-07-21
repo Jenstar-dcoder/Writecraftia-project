@@ -1,0 +1,241 @@
+body{
+    background: whitesmoke;
+}
+/* navigation menu */
+nav {
+    display: flex;
+    color: white;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #043c74;
+    font-weight: 400;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.logo {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    margin-top: 15px;
+    margin-left: 10px;
+    border: none;
+}
+
+.box1 {
+    display: flex;
+    font-family: 'poppins', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    margin-inline-start: 20px;
+    color: white;
+    font-family: 'poppins', sans-serif;
+}
+
+button {
+    margin-right: 15px;
+    border-radius: 5px;
+    height: 30px;
+    background-color:  rgb(4, 60, 116);
+    color: white; 
+    font-family: 'poppins', sans-serif; 
+    line-height: 1.5;
+    letter-spacing: -0.5px;
+}
+
+/* section 1 */
+.p1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'poppins', sans-serif;
+    line-height: 1.5;
+    letter-spacing: -0.5px;
+    font-size: 20px;
+    font-weight: 400px;
+    margin-top: -50px;
+}
+
+h1{
+    color: rgb(4, 60, 116);
+    margin: 10px;
+    font-size: 40px;
+    font-weight: 700px;
+}
+
+.img1{
+    width: 400px;
+    height: 400px;
+    border-radius: 20px;
+    border: 2px solid rgb(4, 60, 116); 
+    margin-top: 30px;
+    margin-left: 100px;
+    border-width: 5px;
+}
+
+.box2 {
+    display: flex;
+    width: 90%;
+    align-items: center;
+    padding-left: 10px;
+    margin-top: -30px;
+}
+
+/* section 2 */
+section{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    padding-top: 100px;
+    font-family: 'poppins', sans-serif;
+    line-height: 1.5;
+    letter-spacing: -1px;
+    padding-inline-start: -50px;
+}
+
+.services {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    height: 500px;
+}
+
+.box5{
+    border-radius: 10px;
+    background-color:  rgb(4, 60, 116);
+    margin-top: -200px;
+    height: 250px;
+    width: 310px;
+    color: white;
+}
+
+img{
+    height:250px;
+    width: 290px;
+    border-radius: 10px;
+    border-style: solid;
+    border-width: 5px;
+    border-color: white;
+    margin: 5px;
+}
+h2{
+
+    text-align: center;
+    margin-bottom: -50px;
+    color:  rgb(4, 60, 116);
+    text-align: center;
+    font-family: 'poppins' sans-serif;
+    letter-spacing: -1px;
+    font-size: 40px;
+    font-weight: 700px;
+}
+
+h4{
+    margin-left: 20px;
+    margin-top: -65px;
+}
+
+/* section 3 */
+.availability {
+  margin-top: -200px;
+  padding: 0 20px;
+  font-family:'poppins' sans-serif;
+  justify-content: center;
+  align-items: center;
+}
+
+h2 {
+  color: #004080;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+table {
+  width: 200%;
+  height: 300%;
+  background-color: #ffffff;
+  border-radius: 10px;
+  margin-left: -200px;
+  margin-bottom: 50px;
+}
+
+table th {
+  background-color: #004080;
+  color: #ffffff;
+  font-weight: 600;
+  text-align: left;
+  padding: 14px 18px;
+  border-radius: 5px;
+}
+
+table td {
+  padding: 12px 18px;
+  border-bottom: 1px solid #eef2f5;
+  color: #333333;
+}
+
+table tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+table tbody tr:hover {
+  background-color: #f1f5f9;
+}
+
+/* footer section */
+.footer {
+  background-color: #002b49;
+  color: #ffffff;
+  padding: 30px 20px 20px;
+  font-family: 'poppins', sans-serif;
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+.footer-contact {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-icon {
+  width: 22px;
+  height: 22px;
+  border: none;
+  filter: brightness(0) invert(1); 
+}
+
+.contact-item span {
+  font-size: 0.95rem;
+  color: #d1e3f0;
+}
+
+.footer-bottom {
+  width: 100%;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  padding-top: 15px;
+  text-align: center;
+  font-size: 15px;
+  color: #a0c4df;
+}
+
+.footer-bottom span {
+  color: #ffffff;
+  font-weight: bold;
+}
